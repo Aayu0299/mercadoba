@@ -1,0 +1,67 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import React, { useState } from "react";
+import CancelBlockModal from "./CancelBlock";
+
+export default function DeleteChatModal({
+  chatDeleteModalOpen,
+  closeDeleteChatModal,
+  handleDeleteChat,
+}) {
+  const t = useTranslations();
+  const [isCancelModalOpen, setIsCancelModalOpen] = useState(false);
+
+  const closeCancelModal = () => {
+    setIsCancelModalOpen(false);
+    closeDeleteChatModal();
+  };
+
+  return (
+    <div>
+      {chatDeleteModalOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-blackTrasparent bg-opacity-50">
+          <div className="bg-white w-full max-w-[320px] sm:max-w-[420px] rounded-[5px] relative">
+            <div className="h-[50px] relative p-4">
+              <div className="absolute bottom-[-65px] left-[38%] bg-white p-3 rounded-lg">
+                <div className="flex items-center justify-center w-20 h-20 border-4 border-[#facea8] rounded-full text-[#f8bb86] text-5xl font-bold">
+                  !
+                </div>
+              </div>
+            </div>
+            <div className="text-center mt-10 p-4">
+              <h2 className="text-[24px] font-semibold my-[5px] text-lightBlackText">
+                {t("ARE_YOU_SURE")}
+              </h2>
+              <p className="text-[15px] font-normal text-slateGray">
+                {" "}
+                {t("SURE_DELETE_CHAT")}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center justify-center p-3 ">
+              <button
+                className="text-white font-semibold m-1 text-[15px] py-[12px] px-[16px] bg-greyColorShade rounded-[5px] leading-[1] tracking-[0.05em]"
+                onClick={() => setIsCancelModalOpen(true)}
+              >
+                {t("NO_KEEP_UP")}
+              </button>
+              <button
+                className="text-white font-semibold m-1 text-[15px] py-[12px] px-[16px] bg-vividBlue rounded-[5px] leading-[1]"
+                onClick={handleDeleteChat}
+              >
+                {t("CONFIRM_DELETE")}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+      {isCancelModalOpen && (
+        <CancelBlockModal
+          isCancelModalOpen={isCancelModalOpen}
+          closeCancelModal={closeCancelModal}
+          titleText={t("CHAT_IS_SAFE")}
+        />
+      )}
+    </div>
+  );
+}

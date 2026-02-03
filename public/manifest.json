@@ -1,0 +1,21 @@
+{
+    "name": "Mercadoba",
+    "short_name": "Mercadoba",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#000000",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/mercadoba_logo_192x192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/mercadoba_logo_512x512.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ]
+}

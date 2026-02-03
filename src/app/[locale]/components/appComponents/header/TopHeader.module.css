@@ -1,0 +1,3 @@
+.exampleCls{
+    @apply px-6 py-[10px] flex items-center minDesktop:justify-between
+}

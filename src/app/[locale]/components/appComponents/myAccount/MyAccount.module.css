@@ -1,0 +1,37 @@
+.submitButton {
+  @apply text-[15px] font-normal rounded-[25px] px-4 py-2 transform hover:scale-95 
+           hover:[transition:all_ease-in-out_.3s] bg-darkBlue text-white 
+           hover:bg-darkBlue disabled:bg-gray-400 disabled:text-gray-700 
+           disabled:cursor-not-allowed;
+}
+
+.cancelButton {
+  @apply text-[15px] font-semibold rounded-[25px] px-4 py-2 transform hover:scale-95 
+           hover:[transition:all_ease-in-out_.3s] bg-[#777] text-white 
+           hover:bg-[#777] disabled:bg-gray-400 disabled:text-gray-700 
+           disabled:cursor-not-allowed;
+}
+
+.switchButton {
+  @apply text-[15px] font-normal rounded-[25px] px-[16px] py-[11px] w-full transform hover:scale-95 
+           hover:[transition:all_ease-in-out_.3s] bg-darkBlue text-white 
+           hover:bg-darkBlue disabled:bg-gray-400 disabled:text-gray-700 
+           disabled:cursor-not-allowed
+           transition-all ease-in-out duration-500  hover:bg-[radial-gradient(circle,_transparent_1%,_#6164b1_1%)] hover:bg-center hover:bg-[length:15000%];
+}
+
+.backButton {
+  @apply text-[1rem] font-normal text-white bg-darkBlue rounded-[.25rem] px-3 py-2 transform hover:scale-95 
+       hover:[transition:all_ease-in-out_.3s] 
+       hover:bg-darkBlue disabled:bg-gray-400 disabled:text-gray-700 
+       disabled:cursor-not-allowed;
+}
+
+.saveButton {
+  @apply text-[1rem] font-normal rounded-[.25rem] text-[#c53163] border border-[#c53163] ml-[10px] px-3 py-2 m-1 scale-100 transition-all ease-in-out duration-300 
+       hover:scale-[0.95] hover:text-white hover:bg-[#b12b57] hover:border-[#b12b57];
+}
+
+.mainBox {
+  @apply [box-shadow:0px_0px_10px_3px_rgb(231_229_229)!important] rounded-[15px] bg-white p-[20px];
+}

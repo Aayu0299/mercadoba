@@ -1,0 +1,3 @@
+.filterSelect {
+  @apply w-full h-[50px] rounded-[8px] text-grey text-[14px] bg-white pl-[10px] pr-[40px] border border-whitesh focus:outline-none appearance-none;
+}

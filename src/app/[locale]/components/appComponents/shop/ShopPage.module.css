@@ -1,0 +1,31 @@
+.filtetBox {
+  @apply bg-white mb-[20px] rounded-[8px] [box-shadow:0_0_10px_rgb(0_0_0_/_10%)];
+}
+
+.filterButton {
+  @apply w-full bg-darkBlue border border-lightgreyS text-white text-[17px] font-medium h-[50px] px-[15px] py-[10px] capitalize m-0 rounded-tl-[8px] rounded-tr-[8px] flex justify-between items-center focus:outline-none;
+}
+
+.filterInput {
+  @apply appearance-none cursor-pointer mr-2 w-[23px] h-[23px] border border-darkGrayes rounded focus:outline-none checked:after:content-['✔'] checked:after:block checked:after:text-darkBlue checked:after:text-[22px] checked:after:font-light checked:after:leading-none checked:after:text-center checked:border-darkBlue;
+}
+
+.filterLabel {
+  @apply flex items-center justify-between text-lightBlack desktop:pl-[12px] text-[14px] font-normal border-b border-greyShade py-[13px];
+}
+
+.filterLabelBorder {
+  @apply flex items-center justify-between text-lightBlack pl-[12px] text-[14px] font-normal py-[13px];
+}
+
+.filterInnerBox {
+  @apply bg-white px-[15px] py-[12px] rounded-bl-[8px] rounded-br-[8px];
+}
+
+.filterSelect {
+  @apply w-full h-[50px] rounded-[8px] text-grey text-[14px] bg-white pl-[10px] pr-[40px] border border-whitesh focus:outline-none appearance-none;
+}
+
+.filterClearButton {
+  @apply w-full bg-[#e5e5f1] text-darkBlue rounded-[10px] text-[15px] px-[16px] py-[8px] font-medium focus:outline-none transform hover:scale-95 hover:[transition:all_ease-in-out_.3s] mb-[20px] md:mb-[0px];
+}
